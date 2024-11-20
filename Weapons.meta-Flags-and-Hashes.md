@@ -103,69 +103,69 @@ BRIEFCASE
 
 # Weapon Flags
 ```
-CarriedInHand
-Automatic
-Silenced
-FirstPersonScope
+CarriedInHand - Used on every on-foot weapon
+Automatic - Used for automatic weapons
+Silenced - Forces the weapon to have a fake suppressor and displays it as attachment in weapon wheel
+FirstPersonScope - Used on sniper rifles, forces first person to immediately enable scope zoom view
 ArmourPenetrating
 ApplyBulletForce
-Gun
-CanLockonOnFoot
-CanLockonInVehicle
-Homing
-CanFreeAim
-Heavy
-TwoHanded
+Gun - Used on every gun
+CanLockonOnFoot - Enables controller lock-on when on-foot
+CanLockonInVehicle - Enables controller lock-on when in vehicle
+Homing - Homing missiles
+CanFreeAim - Used on every gun
+Heavy - Used on minigun, prevents player from jumping
+TwoHanded - Used on weapons that have 2 handed idle/walking/run animations
 Launched
-MeleeBlade
-MeleeClub
-AnimReload
-AnimCrouchFire
-CreateVisibleOrdnance
-TreatAsOneHandedInCover
-TreatAsTwoHandedInCover
-Thrown
+MeleeBlade - Does nothing, used for script checks, bladed melee weapon
+MeleeClub - Does nothing, used for script checks, baseball bat weapon
+AnimReload - Allows the weapon to have a reload animation
+AnimCrouchFire - Seems to be unused
+CreateVisibleOrdnance - When enabled it will create a projectile mounted to the weapon, see Rocket Launcher
+TreatAsOneHandedInCover - Will be treated like a pistol in cover
+TreatAsTwoHandedInCover - Will be treated like a rifle in cover
+Thrown - Self explanatory
 Bomb
-UsableOnFoot
-UsableUnderwater
-UsableClimbing
-UsableInCover
+UsableOnFoot - Self explanatory
+UsableUnderwater - Allows to use the weapon underwater, in vanilla game only on knife but can be enabled on a gun (which is pretty buggy)
+UsableClimbing - Won't hide the weapon while climbing
+UsableInCover - Won't unequip the weapon while in cover
 AllowEarlyExitFromFireAnimAfterBulletFired
 DisableRightHandIk
 DisableLeftHandIkInCover
 DontSwapWeaponIfNoAmmo
-UseLoopedReloadAnim
-DoesRevivableDamage
+UseLoopedReloadAnim - Use a looped reload animation system, see Combat Shotgun from Cayo Perico Update
+DoesRevivableDamage - The damage becomes non fatal allowing the NPC to be revived (which never happens anyway)
 NoFriendlyFireDamage
-Detonator
-DisplayRechargeTimeHUD
-OnlyFireOneShot
-OnlyFireOneShotPerTriggerPress
-UseLegDamageVoice
-Lasso
-CanBeFiredLikeGun
+Detonator - Unused, but could possibly work, legacy flag that should make the weapon act as a detonator for sticky bombs
+DisplayRechargeTimeHUD - Displays recharge time as a bar on the HUD based on TimeBetweenShots delay, see Stun Gun
+OnlyFireOneShot - Makes the weapon fire a single shot, but allows the user to hold a button to shoot. Replaces rate of fire from weapon animations to TimeBetweenShots
+OnlyFireOneShotPerTriggerPress - Makes the weapon fire a single shot, making it so the user has to keep pressing the button to shoot. Replaces rate of fire from weapon animations to TimeBetweenShots
+UseLegDamageVoice 
+Lasso - Does nothing, used for script checks
+CanBeFiredLikeGun - Allows to aim the weapon like a gun, for a weapon that isn't an actual gun. For example: Melee Flashlight
 OnlyAllowFiring
 NoLeftHandIK
 NoLeftHandIKWhenBlocked
-RiotShield
+RiotShield - Does nothing, used for script checks
 IgnoreStrafing
 Vehicle
 EnforceAimingRestrictions
 ForceEjectShellAfterFiring
-NonViolent
-NonLethal
-Scary
-AllowCloseQuarterKills
+NonViolent - Disables NPC reactions to the held weapon
+NonLethal - Treat the weapon as non lethal, eg: Stun Gun or Rubber Gun
+Scary - Makes NPC's flee upon seeing the weapon, eg: Minigun
+AllowCloseQuarterKills - Enables weapon takedowns
 DisablePlayerBlockingInMP
 StaticReticulePosition
-CanPerformArrest
+CanPerformArrest - Does nothing, used for script checks
 DiscardWhenSwapped
 AllowMeleeIntroAnim
 ManualDetonation
-SuppressGunshotEvent
-HiddenFromWeaponWheel
-AllowDriverLockOnToAmbientPeds
-NeedsGunCockingInCover
+SuppressGunshotEvent - Disables NPC reactions when the gun is fired
+HiddenFromWeaponWheel - Does not show up in weapon wheel at all
+AllowDriverLockOnToAmbientPeds - Enables lock on while driveby
+NeedsGunCockingInCover - Used on revolvers
 ThrowOnly
 NoAutoRunWhenFiring
 DisableIdleVariations
@@ -175,35 +175,35 @@ DontBreakRopes
 CookWhileAiming
 UseLeftHandIkWhenAiming
 DropWhenCooked
-NotAWeapon
+NotAWeapon - Used on props that are not actual weapons
 RemoveEarlyWhenEnteringVehicles
 DontBlendFireOutro
 DiscardWhenOutOfAmmo
 DelayedFiringAfterAutoSwap
 EnforceFiringAngularThreshold
-ForcesActionMode
+ForcesActionMode - Forces the player to use action mode animations when simply holding the weapon, eg: Minigun
 CreatesAPotentialExplosionEventWhenFired
 CreateBulletExplosionWhenOutOfTime
 DelayedFiringAfterAutoSwapPreviousWeapon
-DisableCombatRoll
-NoWheelStats
+DisableCombatRoll - Disables combat roll
+NoWheelStats - Disables weapon wheel stats
 ProcessGripAnim
-DisableStealth
+DisableStealth - Disables stealth mode
 DangerousLookingMeleeWeapon
 QuitTransitionToIdleIntroOnWeaponChange
 DisableLeftHandIkWhenOnFoot
-IgnoreHelmets
+IgnoreHelmets - Ignores helmet protection
 Rpg
-NoAmmoDisplay
+NoAmmoDisplay - Disables ammo display
 TorsoIKForWeaponBlock
 LongWeapon
-UsableUnderwaterOnly
-MeleeKungFu
+UsableUnderwaterOnly - Makes the weapon usable only underwater, Agent Trevor
+MeleeKungFu - Does nothing, used for script checks, Agent Trevor
 ForceDriveByAssistedAim
 AssistedAimVehicleWeapon
 CanBlowUpVehicleAtZeroBodyHealth
-IgnoreAnimReloadRateModifiers
-DisableIdleAnimationFilter
+IgnoreAnimReloadRateModifiers - Disables the modifier that speeds up the reload animation
+DisableIdleAnimationFilter - Disables idle animations in first person
 PenetrateVehicles
 ScalesDamageBasedOnMaxVehicleHealth
 HomingToggle
@@ -211,28 +211,28 @@ ApplyVehicleDamageToEngine
 Turret
 DisableAimAngleChecksForReticule
 AllowMovementDuringFirstPersonScope
-DriveByMPOnly
-PlacedOnly
-CreateWeaponWithNoModel
-RemoveWhenUnequipped
-BlockAmbientIdles
+DriveByMPOnly - Driveby is enabled only in GTA Online (ignore)
+PlacedOnly - Projectile can only be placed and not thrown
+CreateWeaponWithNoModel - Used for fake animation only weapons, eg: Handcuffs or Garbage Bag
+RemoveWhenUnequipped - Deletes the weapon from inventory once it's unequipped
+BlockAmbientIdles - Disables idle animations
 NotUnarmed
 UseFPSAimIK
 DisableFPSScope
 DisableFPSAimForScope
 EnableFPSRNGOnly
 EnableFPSIdleOnly
-MeleeHatchet
+MeleeHatchet - Does nothing, used for script checks
 UseAlternateFPDrivebyClipset
 AttachFPSLeftHandIKToRight
 OnlyUseAimingInfoInFPS
 UseFPSAnimatedRecoil
 UseFPSSecondaryMotion
 HasFPSProjectileWeaponAnims
-AllowMeleeBlock
-DontPlayDryFireAnim
+AllowMeleeBlock - Enables melee blocking
+DontPlayDryFireAnim - Doesn't play an animation when attempting to fire the gun without bullets
 SwapToUnarmedWhenOutOfThrownAmmo
-PlayOutOfAmmoAnim
+PlayOutOfAmmoAnim - Unused, unknown if works, legacy
 DisableIdleAnimationFilterWhenReloading
 OnFootHoming
 DamageCausesDisputes
@@ -241,17 +241,17 @@ FPSOnlyExitFireAnimAfterRecoilEnds
 SkipVehiclePetrolTankDamage
 DontAutoSwapOnPickUp
 DisableTorsoIKAboveAngleThreshold
-MeleeFist
-NotAllowedForDriveby
+MeleeFist - Does nothing, used for script checks
+NotAllowedForDriveby - Forcefully disables driveby
 AttachReloadObjectToRightHand
 CanBeAimedLikeGunWithoutFiring
-MeleeMachete
-HideReticule
+MeleeMachete - Does nothing, used for script checks
+HideReticule - Hides the crosshair completely
 UseHolsterAnimation
 BlockFirstPersonStateTransitionWhileFiring
-ForceFullFireAnimation
+ForceFullFireAnimation - Makes the entire shooting animation play once you shoot, this can be used for burst weapons assuming animations fit it
 DisableLeftHandIkInDriveby
-CanUseInVehMelee
+CanUseInVehMelee - Can be used as a melee weapon in vehicles, vehicle melee is disabled in singleplayer
 UseVehicleWeaponBoneForward
 UseManualTargetingMode
 IgnoreTracerVfxMuzzleDirectionCheck
@@ -259,30 +259,29 @@ IgnoreHomingCloseThresholdCheck
 LockOnRequiresAim
 DisableCameraPullAround
 VehicleChargedLaunch
-ForcePedAsFiringEntity
+ForcePedAsFiringEntity - Used for turret weapons
 FiringEntityIgnoresExplosionDamage
 IdlePhaseBasedOnTrigger
-HighSpinRate
+HighSpinRate - Increases speed of minigun barrel from 10f to 15f
 EnabledOnlyWhenVehTransformed
-IncendiaryGuaranteedChance
+IncendiaryGuaranteedChance - Incendiary ammo will always set the target on fire rather than it being a chance
 UseCameraHeadingForHomingTargetCheck
 UseWeaponRangeForTargetProbe
 SkipProjectileLOSCheck
 UseRevolverBehaviour
 UseSingleActionBehaviour
-PairedWeaponHolsterAnimation
+PairedWeaponHolsterAnimation - Used on jerry can i believe
 UseInstantAnimBlendFromIdleToFire
 UseInstantAnimBlendFromFireToIdle
 BlockRagdollResponseTaskForPlayer
-FireAnimRateScaledToTimeBetweenShots
-DamageOverTimeShockedEffect
-DamageOverTimeChokingEffect
-DamageOverTimeAllowStacking
+FireAnimRateScaledToTimeBetweenShots - If the firing anim has some kind of gauge/dial that matches up with UI, scale playback rate to match it
+DamageOverTimeShockedEffect - Unimplemented, Cops And Crooks
+DamageOverTimeChokingEffect - Unimplemented, Cops And Crooks
+DamageOverTimeAllowStacking - Unimplemented, Cops And Crooks
 BoatWeaponIsNotSearchLight
 AllowFireInterruptWhenReady
 ResponsiveRecoilRecovery
 OnlyLockOnToAquaticVehicles
-
 ```
 
 # Damage Types
