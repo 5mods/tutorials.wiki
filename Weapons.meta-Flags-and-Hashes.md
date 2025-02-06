@@ -143,7 +143,7 @@ OnlyFireOneShot - Makes the weapon fire a single shot, but allows the user to ho
 OnlyFireOneShotPerTriggerPress - Makes the weapon fire a single shot, making it so the user has to keep pressing the button to shoot. Replaces rate of fire from weapon animations to TimeBetweenShots
 UseLegDamageVoice 
 Lasso - Does nothing, used for script checks
-CanBeFiredLikeGun - Allows to aim the weapon like a gun, for a weapon that isn't an actual gun. For example: Melee Flashlight
+CanBeFiredLikeGun - Doesn't seem to do anything interesting, i was hoping it would allow to fire melee weapons but seems it does not
 OnlyAllowFiring
 NoLeftHandIK
 NoLeftHandIKWhenBlocked
@@ -188,7 +188,7 @@ DelayedFiringAfterAutoSwapPreviousWeapon
 DisableCombatRoll - Disables combat roll
 NoWheelStats - Disables weapon wheel stats
 ProcessGripAnim
-DisableStealth - Disables stealth mode
+DisableStealth - Disables stealth movement animations, does not actually disable stealth completely...
 DangerousLookingMeleeWeapon
 QuitTransitionToIdleIntroOnWeaponChange
 DisableLeftHandIkWhenOnFoot
@@ -244,7 +244,7 @@ DisableTorsoIKAboveAngleThreshold
 MeleeFist - Does nothing, used for script checks
 NotAllowedForDriveby - Forcefully disables driveby
 AttachReloadObjectToRightHand
-CanBeAimedLikeGunWithoutFiring
+CanBeAimedLikeGunWithoutFiring - Allows to aim the weapon like a gun, for a weapon that isn't an actual gun. For example: Melee Flashlight
 MeleeMachete - Does nothing, used for script checks
 HideReticule - Hides the crosshair completely
 UseHolsterAnimation
