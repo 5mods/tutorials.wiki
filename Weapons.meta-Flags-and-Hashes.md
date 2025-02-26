@@ -343,6 +343,18 @@ FIRING_PATTERN_MG
 FIRING_PATTERN_PUMPSHOTGUN
 ```
 
+# NmShotTuningSet
+```
+Normal
+Automatic
+AutomaticMG
+AutomaticSMG
+BurstFire
+Mini
+Shotgun
+Sniper
+```
+
 # Explosion Types
 ```
 ; Example: <HitCar>DONTCARE</HitCar>
