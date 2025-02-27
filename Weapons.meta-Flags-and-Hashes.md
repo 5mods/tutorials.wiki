@@ -141,7 +141,7 @@ Detonator - Unused, but could possibly work, legacy flag that should make the we
 DisplayRechargeTimeHUD - Displays recharge time as a bar on the HUD based on TimeBetweenShots delay, see Stun Gun
 OnlyFireOneShot - Makes the weapon fire a single shot, but allows the user to hold a button to shoot. Replaces rate of fire from weapon animations to TimeBetweenShots
 OnlyFireOneShotPerTriggerPress - Makes the weapon fire a single shot, making it so the user has to keep pressing the button to shoot. Replaces rate of fire from weapon animations to TimeBetweenShots
-UseLegDamageVoice 
+UseLegDamageVoice - Unused, code is commented out, it's supposed to play a leg damage voice line when an NPC is shot in legs. Obviously this does nothing in final version.
 Lasso - Does nothing, used for script checks
 CanBeFiredLikeGun - Doesn't seem to do anything interesting, i was hoping it would allow to fire melee weapons but seems it does not
 OnlyAllowFiring
