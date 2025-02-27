@@ -159,7 +159,7 @@ AllowCloseQuarterKills - Enables weapon takedowns
 DisablePlayerBlockingInMP
 StaticReticulePosition
 CanPerformArrest - Does nothing, used for script checks
-DiscardWhenSwapped
+DiscardWhenSwapped - Player drops the weapon when swapping it to something else. Essentially makes the weapon temporary.
 AllowMeleeIntroAnim
 ManualDetonation
 SuppressGunshotEvent - Disables NPC reactions when the gun is fired
@@ -178,7 +178,7 @@ DropWhenCooked
 NotAWeapon - Used on props that are not actual weapons
 RemoveEarlyWhenEnteringVehicles
 DontBlendFireOutro
-DiscardWhenOutOfAmmo
+DiscardWhenOutOfAmmo - Player drops the weapon when out of ammo.
 DelayedFiringAfterAutoSwap
 EnforceFiringAngularThreshold
 ForcesActionMode - Forces the player to use action mode animations when simply holding the weapon, eg: Minigun
@@ -189,14 +189,14 @@ DisableCombatRoll - Disables combat roll
 NoWheelStats - Disables weapon wheel stats
 ProcessGripAnim
 DisableStealth - Disables stealth movement animations, does not actually disable stealth completely...
-DangerousLookingMeleeWeapon
+DangerousLookingMeleeWeapon - Makes NPC's react to the melee weapon in hand.
 QuitTransitionToIdleIntroOnWeaponChange
 DisableLeftHandIkWhenOnFoot
 IgnoreHelmets - Ignores helmet protection
 Rpg
 NoAmmoDisplay - Disables ammo display
 TorsoIKForWeaponBlock
-LongWeapon
+LongWeapon - Seems to affect the hand grip position when in cover somehow.
 UsableUnderwaterOnly - Makes the weapon usable only underwater, Agent Trevor
 MeleeKungFu - Does nothing, used for script checks, Agent Trevor
 ForceDriveByAssistedAim
