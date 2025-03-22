@@ -115,7 +115,7 @@ CanLockonInVehicle - Enables controller lock-on when in vehicle
 Homing - Homing missiles
 CanFreeAim - Used on every gun
 Heavy - Used on minigun, prevents player from jumping
-TwoHanded - Used on weapons that have 2 handed idle/walking/run animations
+TwoHanded - Used on weapons that have 2 handed idle/walking/run animations, enable this for guns that use Gun_GripL bone
 Launched
 MeleeBlade - Does nothing, used for script checks, bladed melee weapon
 MeleeClub - Does nothing, used for script checks, baseball bat weapon
