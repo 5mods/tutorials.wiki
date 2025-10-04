@@ -2,7 +2,7 @@ you'll want the lastest CW, only available from dexyfex' discord, https://discor
 
 **ambiently spawning vehicles are controlled by ymaps, via a ```cargen```**
 
-https://i.imgur.com/L80AGqp.jpeg
+[img]https://i.imgur.com/L80AGqp.jpeg[/img]
 
 https://i.imgur.com/HTgp5NZ.png
 
