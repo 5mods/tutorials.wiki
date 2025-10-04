@@ -27,6 +27,8 @@ or even a POPGROUP VEH CATEGORY such as LARGE_CITY eg to have to game choose a m
 
 ![alt text](https://i.imgur.com/nQKvO7h.jpeg)
 
+![alt text](https://i.imgur.com/aoBV0xe.jpeg)
+
 You can also make the cargen spawn a vehicle in a specific color (just like in carvariations.meta) and even a specific livery 
 where the livery to use is one minus the sign_ in the YTD 
 so if you want vehicle_sign_8 to show up, set to livery to value '7'
