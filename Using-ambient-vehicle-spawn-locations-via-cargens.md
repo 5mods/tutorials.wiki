@@ -2,13 +2,13 @@ you'll want the lastest CW, only available from dexyfex' discord, https://discor
 
 **ambiently spawning vehicles are controlled by ymaps, via a ```cargen```**
 
-https://i.imgur.com/V5zbyxA.png
+https://i.imgur.com/L80AGqp.jpeg
 
-https://i.imgur.com/iSF9ntA.png
+https://i.imgur.com/HTgp5NZ.png
 
-https://i.imgur.com/fCQfoQS.png
+https://i.imgur.com/JNODDNq.jpeg
 
-https://i.imgur.com/MOlw0s8.jpg
+https://i.imgur.com/98gXNFF.jpeg
 
 Start CW and press T for the toolbar 
 so you can create a new ymap with a new cargen inside
@@ -25,7 +25,7 @@ https://i.imgur.com/uIyYEdl.jpg
 In the dialogue you can type a specific vehicle model 
 or even a POPGROUP VEH CATEGORY such as LARGE_CITY eg to have to game choose a model from what you have in set in popgroups in that category
 
-https://i.imgur.com/mEehBTf.jpg
+https://i.imgur.com/nQKvO7h.jpeg
 
 You can also make the cargen spawn a vehicle in a specific color (just like in carvariations.meta) and even a specific livery 
 where the livery to use is one minus the sign_ in the YTD 
